@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class SmartTravelBookingSystem {
 
-	 static Scanner sc = new Scanner(System.in);
+	static Scanner sc = new Scanner(System.in);
 
 	// ================= DISPLAY MENU =================
 	public static void displayMenu() {
@@ -18,14 +18,8 @@ public class SmartTravelBookingSystem {
 	}
 
 	// ================= COMMON TICKET METHOD =================
-	public static void generateTicket(
-			String travelMode,
-			String passengerName,
-			String source,
-			String destination,
-			String travelType,
-			int tickets,
-			int farePerTicket) {
+	public static void generateTicket(String travelMode, String passengerName, String source, String destination,
+			String travelType, int tickets, int farePerTicket) {
 
 		// Total Calculation
 		int total = farePerTicket * tickets;
@@ -110,14 +104,7 @@ public class SmartTravelBookingSystem {
 		System.out.println("Enter Number Of Tickets:");
 		int tickets = sc.nextInt();
 
-		generateTicket(
-				"BUS",
-				name,
-				source,
-				destination,
-				busType,
-				tickets,
-				fare);
+		generateTicket("BUS", name, source, destination, busType, tickets, fare);
 	}
 
 	// ================= TRAIN BOOKING =================
@@ -172,14 +159,7 @@ public class SmartTravelBookingSystem {
 		System.out.println("Enter Number Of Tickets:");
 		int tickets = sc.nextInt();
 
-		generateTicket(
-				"TRAIN",
-				name,
-				source,
-				destination,
-				trainType,
-				tickets,
-				fare);
+		generateTicket("TRAIN", name, source, destination, trainType, tickets, fare);
 	}
 
 	// ================= FLIGHT BOOKING =================
@@ -234,14 +214,7 @@ public class SmartTravelBookingSystem {
 		System.out.println("Enter Number Of Tickets:");
 		int tickets = sc.nextInt();
 
-		generateTicket(
-				"FLIGHT",
-				name,
-				source,
-				destination,
-				flightType,
-				tickets,
-				fare);
+		generateTicket("FLIGHT", name, source, destination, flightType, tickets, fare);
 	}
 
 	// ================= MAIN METHOD =================
